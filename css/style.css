@@ -1,0 +1,525 @@
+
+.container{
+    /* background-color: #ffffff; */
+    box-shadow: 0 0 45px rgba(0, 0, 0, .08);
+    
+}
+/* back-to-top */
+#btn-back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: none;
+  }
+
+  #btn-back-to-top svg{
+    margin-bottom: 4px;
+    vertical-align: none !important;
+  }
+
+  .no-shadow {
+    box-shadow: none;
+}
+
+
+/* body{
+    background: #f8f8f8 !important; 
+} */
+
+
+/* --------------------------------------HERO--------------------------------------- */
+
+.hero .container{
+    box-shadow: 0 -15px 25px rgba(0, 0, 0, .08);
+    
+}
+
+.hero .container {
+    margin-top: -17vh;
+  }
+  
+  /* При разрешении экрана 630px и меньше убираем margin-top */
+  @media (max-width: 630px) {
+    .hero .container {
+      margin-top: 0 !important; /* Убираем отрицательное значение */
+    }
+  }
+
+.hero {
+    margin-top: 55px;
+}
+/* 
+.hero h1{
+    margin-bottom: 10px;
+}
+
+.mask {
+	position: absolute;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	width: 100%;
+	height: 92vh;
+	overflow: hidden;
+	background-attachment: fixed;
+	background-color: rgba(0, 0, 0, 0.05);
+    margin-top: 55px;
+}
+
+
+
+.bg-image {
+	background-image: url('../assets/img/1.jpg');
+	height: 92vh;
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+} */
+
+/* -------------------------------------------------------------------------------- */
+
+
+
+
+/* --------------------------------------???--------------------------------------- */
+/* .htext{
+    padding-top:15%;
+    padding-bottom: 25%;
+
+    color: #ffffff;
+} */
+
+.container-fluid a{
+    text-decoration: none;
+    /* color: #fff; */
+    cursor: pointer; 
+}
+
+
+.nav-link{
+    text-decoration: none;
+    /* color: #fff; */
+    cursor: pointer;
+}
+
+
+/* -------------------------------------------------------------------------------- */
+
+
+
+
+/* --------------------------------------BURGER--------------------------------------- */
+
+
+
+/* ----------nav-scrol and width----------- */
+.navbar-scrolled{
+    background-color: #ff9900;
+    /* background: linear-gradient(0.15turn,#202122,#2e2e2e ); */
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+header{
+    transition: all 0.5s ;
+}
+
+.navbar-width{
+    background-color: #ff9900;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+
+
+
+/* ------------nav---------- */
+
+header a:hover{
+    transition: 0.7s;
+}
+
+.navbar-toggler {
+    --bs-navbar-color: rgb(0 0 0 / 0%);}
+
+
+.navbar-toggler {
+    width: 20px;
+    height: 20px;
+    position: relative;
+    transition: .5s ease-in-out;
+    
+}
+
+.navbar-toggler,
+.navbar-toggler:focus,
+.navbar-toggler:active,
+.navbar-toggler-icon:focus {
+    outline: none;
+    box-shadow: none;
+    border: 0;
+    position: relative;
+}
+
+.navbar-toggler span {
+    margin: 0;
+    padding: 0;
+}
+
+.toggler-icon {
+    display: block;
+    position: absolute;
+    height: 3px;
+    width: 100%;
+    background: rgb(104, 125, 168);
+    border-radius: 1px;
+    opacity: 1;
+    left: 0;
+    transform: rotate(0deg);
+    transition: .25s ease-in-out;
+}
+
+.middle-bar {
+    margin-top: 0px;
+}
+
+
+/* State when the navbar is collapsed */
+
+.navbar-toggler.collapsed .top-bar {
+    position: absolute;
+    top: 0px;
+    transform: rotate(0deg);
+}
+
+.navbar-toggler.collapsed .middle-bar {
+    opacity: 1;
+    position: absolute;
+    top: 10px;
+    filter: alpha(opacity=100);
+}
+
+.navbar-toggler.collapsed .bottom-bar {
+    position: absolute;
+    top: 20px;
+    transform: rotate(0deg);
+}
+
+/* when navigation is clicked */
+
+.navbar-toggler .top-bar {
+    top: inherit;
+    transform: rotate(135deg);
+}
+
+.navbar-toggler .middle-bar {
+    opacity: 0;
+    top: inherit;
+    filter: alpha(opacity=0);
+}
+
+.navbar-toggler .bottom-bar {
+    top: inherit;
+    transform: rotate(-135deg);
+}
+
+/* Color of 3 lines */
+
+.navbar-toggler.collapsed .toggler-icon {
+    background: linear-gradient( 263deg, rgb(69, 83, 107) 0%, rgb(104, 125, 168) 100% );
+}
+/* -------------------------------------------------------------------------------- */
+
+
+
+
+/* -------------------------------------FOOTER--------------------------------------- */
+
+
+footer{
+    background-color: #99999996;  
+      color: #535353;
+      
+    }
+    
+    footer .nav-link{
+        color: #535353;
+        cursor: pointer;
+    
+    }
+    footer .nav-link:hover {
+      color: rgb(82, 82, 82) !important;;
+    }
+    /* -------------------------------------------------------------------------------- */
+
+
+
+    /* -------------------------------------GALLERY--------------------------------------- */
+    /* .gallery a{
+        width: 150px;
+        text-align: center;
+    }
+    
+    .gallery a.active {
+        background-color: white !important;
+        color: black !important;
+    }
+    
+    .gallery a.active span{
+        color: black !important;
+    }
+    
+    .gallery span{
+        width: 150px;
+    } */
+
+/* -------------------------------------------------------------------------------- */
+
+/* --------------------------------------MENU------------------------------------ */
+
+
+.menu a:hover{
+    
+    color: #000;
+}
+
+
+.menu a.active {
+	/* background: linear-gradient(45deg, #cfcfcf, #e01d1d); */
+    color: #ff9900 !important; 
+    
+    border-bottom-color: currentcolor;
+    
+}
+
+
+.menu a{
+    color: #000000 !important;
+}
+
+/* -------------------------------------------------------------------------------- */
+
+/* --------------------------------------CONTACT------------------------------------ */
+
+.contact{
+    color: #000;
+}
+
+
+
+.contact .info-item {
+	box-shadow: 0 0 45px rgba(0, 0, 0, .1);
+	padding: 10px 25px;
+}
+
+.contact .info-item .icon {
+	color: black;
+
+	width: 56px;
+	height: 56px;
+	font-size: 24px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+	
+	margin-right: 15px;
+}
+
+/* -------------------------------------------------------------------------------- */
+
+
+/* ---------------------------------- FORM----------------------------------*/
+
+.reserv_form button{
+    box-shadow: 0 0 15px rgba(0, 0, 0, .1);
+}
+.reserv_form button:hover{ 
+    color: #000!important;;
+background-color: #ff9900;
+
+} 
+
+.reserv_form{
+    color: #000!important;
+}
+
+
+.reserv_form .form-floating label{
+    margin-left: 10px;
+    color: rgba(0, 0, 0, 0.7) !important;
+}
+
+
+.nav-link:hover {
+  color: rgb(85, 54, 54) !important;;
+}
+
+
+/* -------------------------------------------------------------------------------- */
+
+
+/* ---------------------------------- HERO OTHER PAGES ----------------------------------*/
+
+.other_hero{
+    background: #ff9900;
+    }
+
+    .other_hero a{
+        text-decoration: none;
+        color: #000;
+    }
+    .other_hero .container-fluid{
+        margin-top: 55px;
+    }
+    
+    .footer_alt footer{
+        background-color: #99999996;  
+      color: #535353;
+    }
+
+
+    footer .footer{
+        padding-top: 5rem;
+	padding-bottom: 5rem;
+    } 
+
+    .footer_alt hr{
+        
+        margin-top: 20px;
+    }
+    
+/* -------------------------------------------------------------------------------- */
+
+
+
+/*--------------------------------- menu download----------------------------------- */
+
+.download-btn{
+    --bs-btn-hover-border-color: none;
+    --bs-btn-border-color: none;
+}
+
+.download-btn:hover {
+    background-color: #b1af33 !important;
+    /* color: rgb(0, 0, 0) !important; */
+}
+.dmenu a{
+    background-color: #c4c25eda !important;
+    color: white !important;
+}
+/* ---------------------------------------------------------------------------- */
+
+
+
+
+/*--------------------------------- motel----------------------------------- */
+
+
+        .motel_rooms .nav-tabs {
+            border-bottom: 1px solid #ddd;
+        }
+        .motel_rooms  .nav-item {
+            margin-right: 10px;
+        }
+        .motel_rooms  .nav-link {
+            color: #000;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            padding: 10px 15px;
+        }
+        .motel_rooms  .nav-link.active {
+            
+            color: #ff9900 !important;
+           
+        }
+        .motel_rooms  .nav-link i {
+            margin-right: 5px;
+        }
+        .motel_rooms  .tab-content {
+            margin-top: 20px;}
+
+/* ---------------------------------------------------------------------------- */
+
+
+
+
+/*--------------------------------- commets----------------------------------- */
+
+        
+            .comment_section button{
+                box-shadow: 0 0 15px rgba(0, 0, 0, .1);
+            }
+            .comment_section button:hover{ 
+                color: #000!important;
+            background-color: #dad868;
+            }
+
+
+            .lead{
+                font-size: 1.1rem !important;
+            }
+
+
+
+
+            .coment_carousel .carousel-control-prev, 
+            .coment_carousel .carousel-control-next {
+                transition: background ;
+            }
+
+            .coment_carousel .carousel-control-prev:hover, 
+            .coment_carousel .carousel-control-next:hover {
+                background: linear-gradient(to right, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.0));
+                
+            }
+
+            .coment_carousel .carousel-control-next:hover {
+                background: linear-gradient(to left, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.0));
+                
+            }
+/* -------------------------------------------------------------------------------- */
+
+
+
+/*--------------------------------- events----------------------------------- */
+
+
+/* ---------------------------------------------------------------------------- */
+/* Прижать футер к низу */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+footer {
+    margin-top: auto;
+}
+/* ========== ОРАНЖЕВАЯ КНОПКА ========== */
+.btn-orange {
+    background-color: #ff9900 !important;
+    color: #fff !important;
+    border: none !important;
+    box-shadow: 0 4px 15px rgba(255, 153, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+.btn-orange:hover {
+    background-color: #e68a00 !important;
+    color: #fff !important;
+    box-shadow: 0 6px 20px rgba(255, 153, 0, 0.5);
+    transform: translateY(-2px);
+}
+
+.btn-orange:active {
+    background-color: #cc7a00 !important;
+    transform: translateY(0);
+}
